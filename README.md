@@ -1,5 +1,6 @@
 # Automatic-solar-panel-tracker
 To design an automatic solar panel tracking prototype
+
 #include <Servo.h>
 
 Servo trackerServo;
